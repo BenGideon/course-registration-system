@@ -1,1 +1,1 @@
-# course-registration-system
+# Course Registration System
